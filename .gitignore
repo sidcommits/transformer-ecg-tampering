@@ -1,0 +1,42 @@
+# Ignore all CSVs (never commit real participant ECG data)
+*.csv
+*.xlsx
+*.mat
+*.dat
+# Allow the header-only example templates
+!data/*/S35_*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Model checkpoints and saved weights
+*.h5
+*.keras
+*.pt
+*.pth
+*.pkl
+*.joblib
+saved_models/
+checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
